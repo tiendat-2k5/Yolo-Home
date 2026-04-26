@@ -1,0 +1,44 @@
+# ==========================================
+# 1. Secret Information
+# ==========================================
+**/secrets.h
+**/config.py
+.env
+*.env
+credentials.*
+*_secret.*
+
+# ==========================================
+# 2. PLATFORMIO (Dành cho ESP32-S3 CAM)
+# ==========================================
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+libdeps/
+
+# ==========================================
+# 3. MICROPYTHON & MICROPICO (Dành cho YOLO:bit)
+# ==========================================
+# Chặn file cấu hình phần cứng nội bộ của MicroPico
+**/.micropico
+
+# Chặn các file rác sinh ra trong quá trình chạy Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# 4. MÔI TRƯỜNG VS CODE & IDE
+# ==========================================
+# Chặn thư mục cấu hình editor cá nhân
+.vscode/
+*.code-workspace
+
+# ==========================================
+# 5. FILE HỆ ĐIỀU HÀNH CỦA MÁY TÍNH
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini

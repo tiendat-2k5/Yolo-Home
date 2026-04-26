@@ -1,0 +1,5 @@
+WIFI_SSID = 'Your WIFI'
+WIFI_PASS = 'Your WIFI PASSWORD'
+MQTT_SERVER = 'io.adafruit.com'
+MQTT_USER = 'Your USER NAME'
+MQTT_KEY = 'Your AIOT_KEY'
